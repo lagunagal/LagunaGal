@@ -117,7 +117,7 @@ async function refreshCatalog() {
         return;
     }
 
-    const folder = board.dataset.photoFolder || "catalog-photos/";
+    const folder = board.dataset.photoFolder || "media/catalog-photos/";
     const photos = await loadCatalogPhotos(folder);
 
     renderPhotos(photos);

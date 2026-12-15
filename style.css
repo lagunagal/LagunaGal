@@ -82,6 +82,23 @@ body {
     color: var(--hot-pink);
 }
 
+/* --- PROMO VIDEO --- */
+.promo-video-section {
+    padding: 16px;
+    background-color: var(--light-pink);
+    border-bottom: 3px dashed var(--hot-pink);
+    text-align: center;
+}
+
+.promo-video {
+    display: block;
+    width: min(100%, 760px);
+    max-height: 70vh;
+    margin: 0 auto;
+    border: 3px solid var(--teal);
+    background-color: #111;
+}
+
 /* --- LAYOUT: SIDEBAR & MAIN CONTENT --- */
 .page-layout {
     display: flex;
